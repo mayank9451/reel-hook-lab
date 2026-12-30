@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reel Hook Lab — Hinglish Hook & Caption Generator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>🎬 Reel Hook Lab</h1>
+  <p>Ek topic chuno, ready-to-post Hinglish hooks, captions aur hashtags pao.</p>
+</header>
+
+<main>
+  <section class="controls">
+    <label>Category
+      <select id="category">
+        <option value="baniya">Baniya Pride</option>
+        <option value="bhaichara">Bhaichara / Brotherhood</option>
+        <option value="pahad">Pahad / Mountain Drive</option>
+        <option value="sadlove">Sad Love</option>
+        <option value="attitude">Attitude</option>
+        <option value="funny">Funny / Cute</option>
+      </select>
+    </label>
+    <label>Tone
+      <select id="tone">
+        <option value="kadak">Kadak 💀</option>
+        <option value="soft">Soft 🫂</option>
+        <option value="funny">Funny 😄</option>
+      </select>
+    </label>
+    <button id="generate">Generate Hooks</button>
+    <button id="surprise" class="ghost">🎲 Surprise Me</button>
+  </section>
+
+  <section id="results" class="results"></section>
+
+  <section class="favourites">
+    <h2>⭐ Favourites</h2>
+    <div id="favList"><p class="empty">Abhi kuch save nahi hai. Kisi hook par ⭐ dabao.</p></div>
+  </section>
+</main>
+
+<footer>Made by <a href="https://github.com/mayank9451">Mayank Jaiswal</a> · @shivm.hu</footer>
+<script src="script.js"></script>
+</body>
+</html>
