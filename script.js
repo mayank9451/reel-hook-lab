@@ -213,6 +213,46 @@ for (const [cat, g] of Object.entries(GEN)) {
   DATA[cat] = { tags: g.tags, hooks };
 }
 
+
+// ---- More niches (added 31 Dec 2026) ----
+const GEN2 = {
+  gym:{tags:"#gym #fitness #workout #motivation",
+    a:["No pain no gain","Body banti hai mehnat se","Gym mera mandir hai","Pasina bahao, result pao","Kal se nahi, aaj se","Discipline hi power hai","Mirror jhooth nahi bolta","Thakna mana hai","Ek rep aur","Fitness lifestyle hai","Protein aur patience","Subah ki workout, din bhar energy","Kamzor soch, kamzor body","Apne aap se competition hai","Gym jaana aadat hai","Strong bano, excuse nahi"],
+    b:["result khud bolega ji 💪","shortcut koi nahi hota","roz aana padta hai ji","body khud jawab degi","yahi asool hai fitness ka","motivation kabhi kabhi aata hai ji","mehnat dikh jati hai","manzil abhi baaki hai ji","yahi jeet hai asli","diet bhi utni hi zaroori hai ji"]},
+  travel:{tags:"#travel #trip #wanderlust #explore",
+    a:["Safar khoobsurat hai","Duniya ghumna hai","Bag pack karo","Nayi jagah, nayi kahani","Travel dil ko sukoon deta hai","Raaste bulate hain","Ek trip zindagi badal deti hai","Ghoomna shauk hai","Map se zyada dil ki suno","Har sheher ek kahani hai","Sunset har jagah khoobsurat hai","Travel matlab yaadein","Paisa ghumne me lagao","Zindagi chhoti hai","Photo se zyada pal jiyo","Wanderlust dil me hai"],
+    b:["manzil se zyada raasta pyara hai ji ✈️","ek ek karke sab jagah jaana hai","zindagi wait nahi karti ji","har mod par kuch naya milta hai","isliye nikal pado ji","mana karna mushkil hai","bas himmat chahiye ji","kaam to chalta rahega","wahi le jayega sahi jagah ji","bas sunne wala chahiye"]},
+  food:{tags:"#foodie #food #tasty #streetfood",
+    a:["Khana matlab khushi","Chai bina din adhoora","Street food ka maza hi alag hai","Pet bhara, dil khush","Mummy ke haath ka khana best hai","Biryani dil ki dhadkan hai","Pizza party kab hai","Meetha khane ka mann hai","Foodie hona gunaah nahi","Garam samosa, thandi shaam","Khana dekh kar smile aa jati hai","Diet kal se pakki","Momos bina life adhoori","Chole bhature Sunday special","Khana share karna pyar hai","Bhookh lagi hai boss"],
+    b:["diet gayi tel lene ji 🍔","pehle chai phir baat hogi","hotel bhi fail hai iske aage ji","ab neend pakki hai","duniya ka koi chef nahi bana sakta ji","mana karna mushkil hai","dost bulaye to mana nahi karte ji","cake dekh kar rukna mushkil hai","ye to talent hai ji","best combo hai ye"]},
+  shayari:{tags:"#shayari #poetry #urdu #dil",
+    a:["Dil ki baat labon par aayi hai","Teri yaad me raat guzri hai","Mohabbat me dard bhi meetha hai","Chand se baatein ki hain aaj","Tera naam liya to muskurahat aayi","Ishq me haar bhi jeet hai","Dil ne kaha tha ruk ja","Aankhon me sapne tere hain","Waqt ne sikha diya sabr","Teri gali se guzre to dil dhadka","Khamoshi bhi ek shayari hai","Dil ka haal kya sunayein","Tum mile to lafz mil gaye","Dard ko shayari bana diya","Raaton ko jaagna aadat ban gayi","Tere bina adhoori hai kahani"],
+    b:["sunne wala koi apna ho ji 📜","neend phir bhi nahi aayi","ye baat sirf dil jaanta hai ji","wo bhi tera naam leta hai","ye asar hai mohabbat ka ji","jo dil se khele wo kya jaane","par kismat ne suna nahi ji","neend me bhi tum hi ho","ab shikayat nahi kisi se ji","purani yaadein taaza ho gayi"]},
+  student:{tags:"#student #college #exam #hostellife",
+    a:["Exam aa gaya hai","Hostel life best life hai","Notes maangna talent hai","Last night study zindabad","Attendance short hai","College ke dost family hain","Assignment kal submit hai","Result ka dar sabko hai","Class bunk plan ready hai","Canteen ki chai best hai","Padhai aur neend ki ladai hai","Syllabus pahad jaisa hai","Topper dost chahiye sabko","Library me neend aati hai","Degree sapna hai","Student life golden hai"],
+    b:["padhai abhi shuru nahi hui ji 🎓","ghar ki yaad bhi aati hai","topper dost zindabad ji","subah paper hai phir bhi confidence hai","proxy ka jugaad karo ji","ye din phir nahi aayenge","likhna abhi baaki hai ji","mummy ki daant pakki hai","teacher ko pata na chale ji","wahi asli adda hai humara"]},
+  bike:{tags:"#bike #rider #car #drive",
+    a:["Bike meri jaan hai","Long drive ka plan hai","Speed se zyada style hai","Rider kabhi rukta nahi","Gaadi meri pehchan hai","Highway par sukoon hai","Helmet pehno, safe raho","Petrol mehenga, shauk bada","Night drive best drive hai","Engine ki awaaz music hai","Road trip bula rahi hai","Bike par duniya chhoti lagti hai","Car me dost, music full","Raste lambe, iraade pakke","Drive karna therapy hai","Meri gaadi, meri shaan"],
+    b:["safar iske bina adhoora hai ji 🏍️","dost ready ho jao","dikhawa nahi, pasand hai ji","manzil khud mil jati hai","sambhal ke rakhna padta hai ji","sheher ka shor peeche reh jata hai","ghar wale wait karte hain ji","phir bhi ghumna hai","chand saath chalta hai ji","dil ko sukoon milta hai"]},
+  nature:{tags:"#nature #green #peace #earth",
+    a:["Nature dil ko sukoon deta hai","Ped lagao, zindagi bachao","Baarish ki khushboo best hai","Subah ki hawa taazi hai","Nadi kinare sukoon hai","Hariyali aankhon ko thandak deti hai","Suraj ki pehli kiran","Panchhiyon ki awaaz music hai","Mitti ki khushboo ghar jaisi hai","Aasmaan kitna bada hai","Phool khilte hain muskurane ko","Thandi hawa dil khush kar deti hai","Nature sabse bada artist hai","Chandni raat khoobsurat hai","Ped ki chhaon maa jaisi hai","Prakriti se pyar karo"],
+    b:["sheher me ye kahan milta hai ji 🌿","aane wali peedhi ke liye","dil khush ho jata hai ji","din ban jata hai isse","waqt ruk sa jata hai ji","isliye bahar niklo kabhi","umeed leke aati hai ji","subah isse khoobsurat hoti hai","dil ko ghar yaad aata hai ji","hum kitne chhote hain iske saamne"]},
+  birthday:{tags:"#birthday #happybirthday #party #celebration",
+    a:["Happy birthday bhai","Aaj ka din tumhara hai","Cake kaatne ka time hai","Ek saal aur bada ho gaya","Janamdin mubarak ho","Party kab de raha hai","Tum jiyo hazaar saal","Birthday boy shine kar raha hai","Aaj no diet, sirf cake","Dost ka birthday, full masti","Umar badhi, samajh bhi badhi","Wish karo dil se","Birthday special din hai","Photo session ready hai","Gift se zyada dua hai","Celebration shuru karo"],
+    b:["hamesha khush raho ji 🎂","party pakki hai aaj","dost sab haazir hain ji","par dil abhi bhi bachcha hai","khushiyan hamesha saath rahein ji","bina party ke nahi chalega","ye dua hai humari ji","aaj sabki nazar tum par hai","kal se diet phir shuru ji","yaadein banegi aaj raat"]},
+  morning:{tags:"#goodmorning #morning #positive #newday",
+    a:["Good morning doston","Naya din, nayi umeed","Subah ki chai ready hai","Suraj nikal aaya hai","Aaj ka din best hoga","Muskaan ke saath din shuru karo","Positive soch, positive din","Uth jao, duniya wait kar rahi hai","Subah ka sukoon alag hai","Kal gaya, aaj tumhara hai","Mehnat ka din hai aaj","Dil khush rakho subah se","Nayi subah, nayi shuruaat","Chai piyo, tension bhagao","Aaj kuch bada karna hai","Bhagwan ka naam lo, din shuru karo"],
+    b:["din aapka shubh ho ji ☀️","kal ki tension chhod do ji","ab din shuru hoga sahi se","umeed bhi saath layi hai ji","bas khud par bharosa rakho","duniya khud acchi lagegi ji","yahi jeet ka raaz hai","sapne poore karne hain ji","is pal ko jee lo","isi pal se jeet shuru hoti hai ji"]},
+  family:{tags:"#family #maa #baap #ghar",
+    a:["Maa ki dua sabse badi taakat hai","Baap ki mehnat kabhi dikhti nahi","Ghar matlab sukoon","Parivaar hi asli daulat hai","Maa ke haath ka khana best hai","Baap ka saaya hi kaafi hai","Ghar wale khush to hum khush","Maa ki godi jannat hai","Parivaar ke bina sab adhoora hai","Behen bhai ka pyar anmol hai","Ghar ki izzat sabse upar hai","Maa baap ki seva hi pooja hai","Chhota ghar, bada dil","Parivaar saath ho to dar kaisa","Maa ki muskurahat sabse pyari hai","Baap ne sikhaaya hai gir ke uthna"],
+    b:["har mushkil aasan ho jati hai ji 🫂","par usi par ghar chalta hai","bahar ki duniya thaka deti hai ji","paisa to aata jata hai","hotel fail hai iske aage ji","duniya ki har taakat chhoti hai","yahi asli kamyabi hai ji","wahan har dard mit jata hai","ye baat waqt sikhaata hai ji","ladai bhi pyar bhi wahi hai"]}
+};
+for (const [cat, g] of Object.entries(GEN2)) {
+  const hooks = [];
+  for (const a of g.a) for (const b of g.b) hooks.push(a + ", " + b);
+  DATA[cat] = { tags: g.tags, hooks };
+}
+
 // Deterministic usage + viral score per caption
 function captionStats(text) {
   let h = 0;
