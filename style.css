@@ -1,7 +1,7 @@
 * { box-sizing: border-box; margin: 0; padding: 0; }
 body {
   font-family: "Segoe UI", system-ui, sans-serif;
-  background: radial-gradient(1000px 500px at 50% -10%, #2a2a2a, #0d0d0d);
+  background: radial-gradient(1000px 520px at 50% -10%, #3a2f05, #141414 55%, #0d0d0d);
   color: #f2f2f2; min-height: 100vh; padding: 24px 16px 48px;
 }
 header { text-align: center; margin-bottom: 28px; }
@@ -57,3 +57,11 @@ footer a { color: #f5c518; text-decoration: none; }
 .card .meta { display:flex; gap:8px; flex-wrap:wrap; margin-top:12px; }
 .card .meta span { background:#262626; border:1px solid #3a3a3a; border-radius:999px; padding:5px 11px; font-size:13px; color:#e8e8e8; }
 .card .meta .viral { color:#f5c518; border-color:#f5c518; font-weight:700; }
+
+header h1 { background: linear-gradient(90deg,#fff,#f5c518); -webkit-background-clip:text; background-clip:text; color:transparent; }
+.searchbar { margin-bottom:14px; }
+.searchbar input { width:100%; background:#171717; border:1px solid #3a3a3a; border-radius:14px; padding:15px 18px; color:#fff; font-size:16px; outline:none; }
+.searchbar input:focus { border-color:#f5c518; box-shadow:0 0 0 3px rgba(245,197,24,.18); }
+.card { transition: transform .18s ease, border-color .18s ease; }
+.card:hover { transform: translateY(-3px); border-color:#f5c518; }
+.controls { box-shadow: 0 12px 32px rgba(0,0,0,.45); }

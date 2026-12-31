@@ -296,8 +296,16 @@ function generate() {
   const tone = document.getElementById("tone").value;
   const { hooks, tags } = DATA[cat];
   const picked = shuffle(hooks).slice(0, 3);
+  renderCards(picked.map((hook) => ({ hook, tags })), tone);
+}
+
+function renderCards(items, tone) {
   results.innerHTML = "";
-  picked.forEach((hook) => {
+  if (!items.length) {
+    results.innerHTML = '<p class="empty" style="color:#8a8a8a;text-align:center">Koi caption nahi mila. Doosra word try karo.</p>';
+    return;
+  }
+  items.forEach(({ hook, tags }) => {
     const caption = `${hook}\n${TONE_LINE[tone]}`;
     const card = document.createElement("article");
     card.className = "card";
@@ -356,6 +364,20 @@ function renderFavs() {
 }
 
 document.getElementById("generate").onclick = generate;
+document.getElementById("search").addEventListener("input", (e) => {
+  const q = e.target.value.trim().toLowerCase();
+  if (q.length < 2) { generate(); return; }
+  const tone = document.getElementById("tone").value;
+  const hits = [];
+  for (const cat of Object.values(DATA)) {
+    for (const hook of cat.hooks) {
+      if (hook.toLowerCase().includes(q)) hits.push({ hook, tags: cat.tags });
+      if (hits.length >= 12) break;
+    }
+    if (hits.length >= 12) break;
+  }
+  renderCards(hits, tone);
+});
 document.getElementById("surprise").onclick = () => {
   const cats = Object.keys(DATA);
   document.getElementById("category").value = cats[Math.floor(Math.random() * cats.length)];
