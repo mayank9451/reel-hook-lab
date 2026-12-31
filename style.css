@@ -65,3 +65,26 @@ header h1 { background: linear-gradient(90deg,#fff,#f5c518); -webkit-background-
 .card { transition: transform .18s ease, border-color .18s ease; }
 .card:hover { transform: translateY(-3px); border-color:#f5c518; }
 .controls { box-shadow: 0 12px 32px rgba(0,0,0,.45); }
+
+.theme-btn{position:absolute;top:18px;right:18px;background:#262626;color:#fff;border:1px solid #3a3a3a;border-radius:999px;padding:9px 13px;cursor:pointer}
+header{position:relative}
+.visitors{color:#8a8a8a;font-size:13px;margin-top:8px}
+.cotd,.trending{max-width:860px;margin:16px auto 0;background:linear-gradient(135deg,#262005,#171717);border:1px solid #f5c518;border-radius:16px;padding:16px 18px;text-align:left}
+.cotd b,.trending b{color:#f5c518}
+.trending{border-color:#3a3a3a;background:#171717}
+.trending ol{margin:10px 0 0 20px;line-height:1.7;color:#e8e8e8}
+.load-more{display:block;margin:20px auto 0}
+.hashtag-box,.about{margin-top:34px;background:#171717;border:1px solid #2c2c2c;border-radius:16px;padding:18px}
+.hashtag-box h2,.about h2{font-size:20px;margin-bottom:12px}
+.hash-row{display:flex;gap:10px}
+.hash-row input{flex:1;background:#0d0d0d;color:#fff;border:1px solid #3a3a3a;border-radius:10px;padding:11px;font-size:15px}
+.hash-out{color:#f5c518;margin-top:12px;line-height:1.7;word-break:break-word}
+.about p{color:#cfcfcf;line-height:1.65}
+.about a{color:#f5c518;text-decoration:none}
+.card .actions{flex-wrap:wrap}
+.card .actions .share{background:#1f7a3d;color:#fff}
+body.light{background:#f4f4f2;color:#141414}
+body.light .controls,body.light .card,body.light .hashtag-box,body.light .about,body.light .trending{background:#fff;border-color:#ddd}
+body.light .card .caption,body.light .about p{color:#333}
+body.light select,body.light .searchbar input,body.light .hash-row input{background:#fff;color:#141414;border-color:#ccc}
+body.light .fav-item{background:#fff;border-color:#ddd}

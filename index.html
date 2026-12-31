@@ -3,14 +3,24 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Reel Hook Lab — Hinglish Hook & Caption Generator</title>
+<title>Reel Hook Lab — 2700+ Viral Hinglish Captions, Hooks & Hashtags</title>
+<meta name="description" content="Free viral Hinglish captions, hooks and hashtags for Instagram Reels. 2700+ captions in 23 niches — Love, Baniya, Bhaichara, Attitude, Motivation and more.">
+<meta name="keywords" content="instagram captions, viral captions, hinglish captions, reel hooks, hashtags, love captions, attitude captions">
+<meta property="og:title" content="Reel Hook Lab">
+<meta property="og:description" content="2700+ viral Hinglish captions for Instagram Reels. Free, one-click copy.">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.svg">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header>
+  <button id="themeToggle" class="theme-btn" title="Light / Dark mode">🌙</button>
   <h1>🎬 Reel Hook Lab</h1>
   <p>Ek topic chuno, ready-to-post Hinglish hooks, captions aur hashtags pao.</p>
   <p id="counter" class="counter"></p>
+  <p id="visitors" class="visitors"></p>
+  <div id="captionOfDay" class="cotd"></div>
+  <div id="trending" class="trending"></div>
 </header>
 
 <main>
@@ -57,6 +67,19 @@
   </section>
 
   <section id="results" class="results"></section>
+  <button id="loadMore" class="load-more">Load More Captions ⬇️</button>
+  <section class="hashtag-box">
+    <h2>#️⃣ Hashtag Generator</h2>
+    <div class="hash-row">
+      <input id="hashInput" type="text" placeholder="Topic likho — jaise: love, gym, pahad">
+      <button id="hashBtn">Generate</button>
+    </div>
+    <p id="hashOut" class="hash-out"></p>
+  </section>
+  <section class="about">
+    <h2>About</h2>
+    <p>Reel Hook Lab banaya hai <b>Mayank Jaiswal</b> ne — Instagram par <a href="https://www.instagram.com/shivm.hu" target="_blank">@shivm.hu</a>, Facebook par <a href="https://facebook.com/shivm.hu" target="_blank">Shivm Hu</a>, GitHub par <a href="https://github.com/mayank9451" target="_blank">@mayank9451</a>. Roz ke reels ke liye ready viral captions, ek click me copy.</p>
+  </section>
 
   <section class="favourites">
     <h2>⭐ Favourites</h2>
@@ -64,7 +87,7 @@
   </section>
 </main>
 
-<footer>Made by <a href="https://github.com/mayank9451">Mayank Jaiswal</a> · @shivm.hu</footer>
+<footer>© 2026 Reel Hook Lab · Made by <a href="https://github.com/mayank9451">Mayank Jaiswal</a> · @shivm.hu</footer>
 <script src="script.js"></script>
 </body>
 </html>

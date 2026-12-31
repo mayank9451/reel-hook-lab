@@ -317,6 +317,7 @@ function renderCards(items, tone) {
       <div class="actions">
         <button class="copy">📋 Copy Caption</button>
         <button class="fav">⭐ Save</button>
+        <button class="share">💬 WhatsApp</button>
       </div>`;
     card.querySelector(".hook").textContent = hook;
     card.querySelector(".caption").textContent = caption;
@@ -327,6 +328,9 @@ function renderCards(items, tone) {
     card.querySelector(".copy").onclick = async () => {
       await navigator.clipboard.writeText(`${caption}\n${tags}`);
       toast("Caption copy ho gaya ✅");
+    };
+    card.querySelector(".share").onclick = () => {
+      window.open("https://wa.me/?text=" + encodeURIComponent(caption + "\n" + tags), "_blank");
     };
     card.querySelector(".fav").onclick = () => {
       if (!favourites.includes(hook)) {
@@ -388,3 +392,53 @@ document.getElementById("surprise").onclick = () => {
 document.getElementById("counter").textContent = "📝 Total captions: " + TOTAL_CAPTIONS.toLocaleString("en-IN");
 renderFavs();
 generate();
+
+// ---- Professional upgrades ----
+const allCaptions = [];
+for (const cat of Object.values(DATA)) for (const hook of cat.hooks) allCaptions.push({ hook, tags: cat.tags });
+
+// Caption of the day (same for everyone, changes daily)
+const daySeed = Math.floor(Date.now() / 86400000);
+const cotd = allCaptions[daySeed % allCaptions.length];
+document.getElementById("captionOfDay").innerHTML = "<b>⭐ Caption of the Day</b><br>" + cotd.hook;
+
+// Trending top 5 by viral score
+const trending = [...allCaptions].sort((a, b) => captionStats(b.hook).viral - captionStats(a.hook).viral).slice(0, 5);
+document.getElementById("trending").innerHTML = "<b>🔥 Trending Captions</b><ol>" +
+  trending.map(t => "<li>" + t.hook + " <span style='color:#f5c518'>(" + captionStats(t.hook).viral + "/100)</span></li>").join("") + "</ol>";
+
+// Visitor counter (this browser)
+let visits = Number(localStorage.getItem("hooklab-visits") || 0) + 1;
+localStorage.setItem("hooklab-visits", visits);
+document.getElementById("visitors").textContent = "👀 Tumne ye website " + visits + " baar kholi hai";
+
+// Theme toggle
+const themeBtn = document.getElementById("themeToggle");
+if (localStorage.getItem("hooklab-theme") === "light") { document.body.classList.add("light"); themeBtn.textContent = "☀️"; }
+themeBtn.onclick = () => {
+  const light = document.body.classList.toggle("light");
+  themeBtn.textContent = light ? "☀️" : "🌙";
+  localStorage.setItem("hooklab-theme", light ? "light" : "dark");
+};
+
+// Load more
+document.getElementById("loadMore").onclick = () => {
+  const tone = document.getElementById("tone").value;
+  const cat = DATA[document.getElementById("category").value];
+  const more = shuffle(cat.hooks).slice(0, 20).map(hook => ({ hook, tags: cat.tags }));
+  const keep = results.innerHTML;
+  renderCards(more, tone);
+  results.insertAdjacentHTML("afterbegin", keep);
+};
+
+// Hashtag generator
+document.getElementById("hashBtn").onclick = async () => {
+  const topic = document.getElementById("hashInput").value.trim().toLowerCase().replace(/[^a-z0-9 ]/g, "");
+  if (!topic) return;
+  const base = topic.replace(/\s+/g, "");
+  const tags = ["#" + base, "#" + base + "reels", "#" + base + "status", "#" + base + "lover",
+    "#viral", "#trending", "#explorepage", "#reelsinstagram", "#relatable", "#shivmhu"].join(" ");
+  document.getElementById("hashOut").textContent = tags;
+  await navigator.clipboard.writeText(tags);
+  toast("Hashtags copy ho gaye ✅");
+};
