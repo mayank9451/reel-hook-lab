@@ -295,7 +295,7 @@ function generate() {
   const cat = document.getElementById("category").value;
   const tone = document.getElementById("tone").value;
   const { hooks, tags } = DATA[cat];
-  const picked = shuffle(hooks).slice(0, 3);
+  const picked = shuffle(hooks).slice(0, 20);
   renderCards(picked.map((hook) => ({ hook, tags })), tone);
 }
 
@@ -372,16 +372,17 @@ document.getElementById("search").addEventListener("input", (e) => {
   for (const cat of Object.values(DATA)) {
     for (const hook of cat.hooks) {
       if (hook.toLowerCase().includes(q)) hits.push({ hook, tags: cat.tags });
-      if (hits.length >= 12) break;
+      if (hits.length >= 20) break;
     }
-    if (hits.length >= 12) break;
+    if (hits.length >= 20) break;
   }
   renderCards(hits, tone);
 });
 document.getElementById("surprise").onclick = () => {
-  const cats = Object.keys(DATA);
-  document.getElementById("category").value = cats[Math.floor(Math.random() * cats.length)];
-  generate();
+  const tone = document.getElementById("tone").value;
+  const all = [];
+  for (const cat of Object.values(DATA)) for (const hook of cat.hooks) all.push({ hook, tags: cat.tags });
+  renderCards(shuffle(all).slice(0, 20), tone);
 };
 
 document.getElementById("counter").textContent = "📝 Total captions: " + TOTAL_CAPTIONS.toLocaleString("en-IN");
