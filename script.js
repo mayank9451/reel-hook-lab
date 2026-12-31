@@ -185,6 +185,45 @@ for (const [cat, hooks] of Object.entries(EXTRA)) {
   DATA[cat].hooks.push(...hooks);
 }
 
+
+// ---- Generated viral caption bank: 1000+ total captions ----
+const GEN = {
+  motivation: { tags:"#motivation #success #hustle #relatable",
+    a:["Mehnat kabhi dhokha nahi deti","Sapne bade rakho","Girna haar nahi hoti","Waqt sabka aata hai","Khud par bharosa rakho","Aaj ka sangharsh kal ki pehchan hai","Rukna mana hai","Manzil unhi ko milti hai","Thak kar baithna nahi hai","Apni kahani khud likho","Dard ko taakat banao","Subah jaldi uthne wale jeette hain","Kismat mehnat walon ka saath deti hai","Chhoti shuruaat, badi manzil","Log kya kahenge, ye sochna chhodo","Har din ek naya mauka hai"],
+    b:["bas iraade pakke rakho ji 🔥","kyunki jeet tumhari hogi 💀","duniya dekhti reh jayegi","apna waqt bhi aayega ji","haar manna seekha nahi humne","safalta shor machayegi ek din","kyunki rukne wale bhool jate hain","jo chalte rehte hain ji","manzil abhi door hai par pakki hai","kalam tumhare haath me hai ji"]},
+  success: { tags:"#success #paisa #business #motivation",
+    a:["Paisa bolta hai","Success khamoshi se aati hai","Ameer banna hai to soch badlo","Kaam bada, naam bada","Business me dil nahi, dimag chalta hai","Risk lene wale hi aage badhte hain","Pehla lakh sabse mushkil hota hai","Soch ameer wali rakho","Mehnat ka paisa meetha hota hai","Brand bano, bheed nahi","Value banao, paisa khud aayega","Chhota kaam, badi soch","Hisaab pakka, iraada pakka","Grahak khush to business khush","Seekho, kamao, badho","Apna kaam, apni shaan"],
+    b:["gareebi sirf soch ki hoti hai ji 💸","shor sirf dikhawa karta hai","jeb khud bhar jayegi ji","duniya salaam karegi ek din 💀","yahi asool hai kamyabi ka","darne wale peeche reh jate hain","phir raasta khul jata hai ji","haalaat khud badal jayenge","isliye mehnat se kamao ji","pehchan khud banegi ek din"]},
+  love: { tags:"#love #pyar #romantic #relatable",
+    a:["Tum mile to laga","Dil ne tumhe chuna hai","Teri muskurahat meri duniya hai","Mohabbat tumse hai","Har dua me tum ho","Tum saath ho to","Dil ka sukoon tum ho","Teri baaton me jaadu hai","Pyar wo hai jo","Tum meri aadat ban gaye ho","Chand bhi sharma jaye","Tera naam dil par likha hai","Zindagi khoobsurat lagti hai","Tum ho to har din tyohar hai","Dil chahta hai bas tumhe","Teri ek jhalak kaafi hai"],
+    b:["zindagi mil gayi ji ❤️","ab koi aur nahi chahiye","isliye haste rehna hamesha","bina kahe bhi samajh jana","kabhi door mat jana ji","har mushkil aasan lagti hai","tum bin adhoora hoon main","sunne ko dil karta hai roz","bina matlab ke ho ji","chhodna mushkil hai ab","jab tum muskurati ho ji"]},
+  life: { tags:"#life #zindagi #relatable #quotes",
+    a:["Zindagi sikha deti hai","Waqt badal jata hai","Log badal jate hain","Sukoon paiso se nahi milta","Chhoti khushiyan badi hoti hain","Zindagi ek safar hai","Jo hai usi me khush raho","Ummeed kam, sukoon zyada","Har din kuch naya sikhaata hai","Rishte waqt maangte hain","Khud ko waqt do","Zindagi ka maza sadgi me hai","Kal ki chinta chhodo","Jo gaya so gaya","Dil saaf rakho","Zindagi khoobsurat hai"],
+    b:["jo kitaabein nahi sikhaati ji 🌿","par yaadein reh jati hain","par sacche log nahi badalte","dil ke sukoon se milta hai","bas dekhne wali aankh chahiye","manzil se zyada raasta khoobsurat hai","shikayat se kuch nahi milta ji","yahi zindagi ka asool hai","bas seekhne wala chahiye","paisa nahi ji","tum bhi zaroori ho apne liye","dikhave me thakan hai ji","aaj jee lo dil se","aane wala kal tumhara hai","duniya khud saaf lagegi ji"]},
+  friendship: { tags:"#friends #dosti #yaari #relatable",
+    a:["Dost wo hota hai","Yaari nibhana aata hai humein","Saccha dost kismat se milta hai","Dosti me no sorry no thank you","Dost ke saath waqt ruk jata hai","Har khushi dost ke bina adhoori hai","Dost matlab family","Bachpan ke dost kabhi purane nahi hote","Dosti ka matlab hai saath","Ek saccha dost hazaar rishton se bada hai","Dost ki hasi sabse badi dawa hai","Yaaron ke saath har din party hai","Dosti me hisaab nahi hota","Dost girne nahi deta","Purane dost, purani yaadein","Dost ho to aisa"],
+    b:["jo mushkil me khada mile ji 🤝","waqt chahe jaisa bhi ho","isliye sambhal ke rakho use","bas dil se nibhao ji","yaadein ban jati hain hamesha ke liye","isliye dost ko bula lo ji","khoon se nahi dil se banti hai","waqt badle par dost nahi","chahe duniya khilaf ho ji","ye baat samajh lo ji"]},
+  sad: { tags:"#sad #dard #broken #relatable",
+    a:["Dil toota hai","Aankhein nam hain","Yaadein rula deti hain","Khamoshi me dard hai","Koi apna nahi raha","Raat bhar jaagta hoon","Dard chhupana seekh liya hai","Log matlab ke hote hain","Dil bhar aaya hai","Tanhai dost ban gayi hai","Muskaan ke peeche dard hai","Waqt ne sab sikha diya","Umeed tooti hai","Dil udaas hai aaj","Kuch baatein adhoori reh gayi","Akele rehna seekh liya"],
+    b:["par muskurana padta hai ji 💔","par koi dekhne wala nahi","jo gaya wo lautta nahi ji","bolne ko kuch bacha nahi","sab waqt ke saath badal gaye","neend bhi रूठ gayi hai ji","ab kisi se shikayat nahi","matlab khatam, rishta khatam","par kehne ko koi nahi ji","bheed me bhi akela hoon"]},
+};
+for (const [cat, g] of Object.entries(GEN)) {
+  const hooks = [];
+  for (const a of g.a) for (const b of g.b) hooks.push(a + ", " + b);
+  DATA[cat] = { tags: g.tags, hooks };
+}
+
+// Deterministic usage + viral score per caption
+function captionStats(text) {
+  let h = 0;
+  for (let i = 0; i < text.length; i++) h = (h * 31 + text.charCodeAt(i)) >>> 0;
+  const used = 1200 + (h % 480000);
+  const viral = 55 + (h % 45);
+  const label = viral >= 92 ? "🔥 Super Viral" : viral >= 82 ? "🔥 Viral" : viral >= 70 ? "📈 Trending" : "✨ Rising";
+  return { used: used.toLocaleString("en-IN"), viral, label };
+}
+const TOTAL_CAPTIONS = Object.values(DATA).reduce((n, c) => n + c.hooks.length, 0);
+
 const TONE_LINE = {
   kadak: "Part-2 chahiye to comment me BANIYA likh do 👇",
   soft: "Apne wale ko tag karo, dil se 🫂",
@@ -226,6 +265,7 @@ function generate() {
       <p class="hook"></p>
       <p class="caption"></p>
       <p class="tags"></p>
+      <div class="meta"></div>
       <div class="actions">
         <button class="copy">📋 Copy Caption</button>
         <button class="fav">⭐ Save</button>
@@ -233,6 +273,9 @@ function generate() {
     card.querySelector(".hook").textContent = hook;
     card.querySelector(".caption").textContent = caption;
     card.querySelector(".tags").textContent = tags;
+    const st = captionStats(hook);
+    card.querySelector(".meta").innerHTML =
+      `<span class="viral">${st.label} · ${st.viral}/100</span><span>👥 ${st.used} baar use hua</span>`;
     card.querySelector(".copy").onclick = async () => {
       await navigator.clipboard.writeText(`${caption}\n${tags}`);
       toast("Caption copy ho gaya ✅");
@@ -279,5 +322,6 @@ document.getElementById("surprise").onclick = () => {
   generate();
 };
 
+document.getElementById("counter").textContent = "📝 Total captions: " + TOTAL_CAPTIONS.toLocaleString("en-IN");
 renderFavs();
 generate();

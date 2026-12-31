@@ -52,3 +52,8 @@ footer a { color: #f5c518; text-decoration: none; }
   border-radius: 999px; opacity: 0; pointer-events: none; transition: opacity .25s;
 }
 .toast.show { opacity: 1; }
+
+.counter { margin-top: 12px; display: inline-block; background:#f5c518; color:#111; font-weight:800; padding:8px 16px; border-radius:999px; }
+.card .meta { display:flex; gap:8px; flex-wrap:wrap; margin-top:12px; }
+.card .meta span { background:#262626; border:1px solid #3a3a3a; border-radius:999px; padding:5px 11px; font-size:13px; color:#e8e8e8; }
+.card .meta .viral { color:#f5c518; border-color:#f5c518; font-weight:700; }
