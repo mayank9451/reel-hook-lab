@@ -88,3 +88,11 @@ body.light .controls,body.light .card,body.light .hashtag-box,body.light .about,
 body.light .card .caption,body.light .about p{color:#333}
 body.light select,body.light .searchbar input,body.light .hash-row input{background:#fff;color:#141414;border-color:#ccc}
 body.light .fav-item{background:#fff;border-color:#ddd}
+body.light header h1{background:linear-gradient(90deg,#141414,#b8860b);-webkit-background-clip:text;background-clip:text}
+body.light header p{color:#555}
+body.light .cotd{color:#f2f2f2}
+body.light .trending ol{color:#222}
+body.light .card .hook{color:#141414}
+body.light .card .meta span{background:#f0f0f0;color:#222;border-color:#ccc}
+body.light .favourites .empty{color:#666}
+body.light footer{color:#666}
