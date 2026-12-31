@@ -265,8 +265,8 @@ function captionStats(text) {
 const TOTAL_CAPTIONS = Object.values(DATA).reduce((n, c) => n + c.hooks.length, 0);
 
 const TONE_LINE = {
-  kadak: "Part-2 chahiye to comment me BANIYA likh do 👇",
-  soft: "Apne wale ko tag karo, dil se 🫂",
+  kadak: "Relate hua to share kar do 💀👇",
+  soft: "Apne wale ko bhej do, dil se 🫂",
   funny: "Sach batao, hasi aayi ya nahi? 😄👇"
 };
 
